@@ -11,7 +11,7 @@ Rutas relativas al repositorio privado de Empresa Automatizada (`Empresa_automat
 | 9 áreas con agentes en ese registro (Gobierno, Finanzas, Ventas, Producto, Marketing, Operaciones, Personas, I+D, Legal) | campos `department:` en `config/agents.yaml:14,23,32,41,50,59,68,77,90,99,108,117,126,135,144,153` |
 | Una cola única de decisiones humanas | `core/hitl_queue.py:1-5`; `docs/adr/ADR-001-arquitectura-multi-agente.md:78-85` |
 | Alertas de L1 a L4 | `core/schemas.py:36-40` |
-| En pausa desde noviembre de 2026 | No está en el repo. Brief de David (13-12-2026) y nota de memoria `project_parada_proyectos_2111.md` (decisión del 21-11-2026). No se da motivo porque el repo no lo documenta |
+| En pausa desde noviembre de 2026 | Estado del proyecto a diciembre de 2026 (decisión del propietario). No se da motivo porque el repo no lo documenta. |
 
 ## La oferta
 
@@ -82,8 +82,8 @@ Capturas reales del dashboard (`dashboard/`) arrancado en local el 13-12-2026 co
 
 ## Dejado fuera a propósito
 
-- Precios: la web (`landing/index.html:889-931`) y `docs/PRICING.md:52` dan esquemas distintos; David decide si se muestran.
+- Precios: la web (`landing/index.html:889-931`) y `docs/PRICING.md:52` dan esquemas distintos; se dejan fuera de la página.
 - Afirmaciones de soberanía, ENS Alto, NIS2, inferencia 100 % local, «22 agentes» (`landing/index.html:765-800`): no verificables con el código y en parte contradictorias con `core/llm/providers.py`.
-- «37 agentes»: solo aparece en `dashboard/seed.py:99` (docstring) y en la descripción de un servidor MCP local; no coincide con ningún registro.
+- «37 agentes»: solo aparece en `dashboard/seed.py:99` (docstring); no coincide con ningún registro.
 - Hora del briefing (7:30): el registro final movió el orquestador a lunes 9:30 (`config/agents.yaml:15`).
 - Clientes, partners, métricas de uso y el motivo de la pausa.
