@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Empresa Automatizada · Caso de estudio de un producto en pausa</title>
+  <meta name="description" content="Caso de estudio de Empresa Automatizada: automatización con IA a medida para empresas y su centro de control de agentes con cola de aprobaciones humanas. Producto en pausa desde noviembre de 2026.">
+  <meta property="og:title" content="Empresa Automatizada · Caso de estudio">
+  <meta property="og:description" content="Automatización con IA a medida y un centro de control para una organización de agentes. Producto en pausa desde noviembre de 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="banner.webp">
+  <meta name="theme-color" content="#0a0908">
+  <link rel="icon" href="assets/logo-ea.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="#contenido">
+        <img src="assets/logo-ea.svg" alt="" width="32" height="32">
+        <span>Empresa Automatizada</span>
+      </a>
+      <nav class="nav" aria-label="Secciones">
+        <ul>
+          <li><a href="#oferta">Oferta</a></li>
+          <li><a href="#agentes">Agentes</a></li>
+          <li><a href="#control">Centro de control</a></li>
+          <li><a href="#arquitectura">Arquitectura</a></li>
+          <li><a href="#capturas">Capturas</a></li>
+          <li><a href="#estado">Estado</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div class="portada">
+      <div class="contenedor">
+        <p class="antetitulo">Caso de estudio · Producto en pausa</p>
+        <h1>Empresa <span class="grad">Automatizada</span></h1>
+        <p class="entradilla">Automatización con IA a medida para empresas: diagnóstico gratuito, implementación en 1-2 semanas y soporte continuo. Sin permanencia. Por dentro, una organización de agentes por departamentos y un centro de control donde una persona aprueba lo que importa.</p>
+        <p class="pastilla"><span class="punto" aria-hidden="true"></span>En pausa desde noviembre de 2026</p>
+
+        <div class="cifras" role="list">
+          <div class="cifra" role="listitem"><b>16</b><span>agentes con código en el registro final</span></div>
+          <div class="cifra" role="listitem"><b>9</b><span>áreas con agentes en ese registro</span></div>
+          <div class="cifra" role="listitem"><b>1</b><span>cola única de decisiones humanas</span></div>
+          <div class="cifra" role="listitem"><b>L1 a L4</b><span>niveles de alerta, de informativa a crítica</span></div>
+        </div>
+      </div>
+    </div>
+
+    <section id="oferta" aria-labelledby="t-oferta">
+      <div class="contenedor">
+        <p class="antetitulo">La oferta</p>
+        <h2 id="t-oferta">Qué recibía una empresa</h2>
+        <p class="intro">El punto de partida era un problema concreto: quien dirige una empresa pequeña dedica una o dos horas al día a abrir varios paneles para saber qué está pasando, y las desviaciones se detectan tarde. La propuesta era identificar las tareas repetitivas y automatizarlas con IA, con un proceso cerrado de principio a fin.</p>
+
+        <ol class="pasos">
+          <li><h3>Diagnóstico gratuito</h3><p>Unos 3 minutos para identificar qué procesos consumen más tiempo en la empresa.</p></li>
+          <li><h3>Sesión estratégica</h3><p>30 minutos por videollamada sobre los 3 procesos con mayor impacto y cómo automatizarlos.</p></li>
+          <li><h3>Propuesta a medida</h3><p>Alcance, plazos y precio cerrado por escrito.</p></li>
+          <li><h3>Implementación</h3><p>Automatizaciones funcionando en 1-2 semanas, con soporte continuo incluido.</p></li>
+        </ol>
+
+        <div class="rejilla r3">
+          <div class="tarjeta">
+            <p class="eti">Incluía</p>
+            <p>Integración con las herramientas que la empresa ya usaba, formación del equipo y soporte y optimización mensual.</p>
+          </div>
+          <div class="tarjeta">
+            <p class="eti">Cada mañana</p>
+            <p>Un briefing en el que el agente coordinador cruzaba los datos de todos los departamentos y señalaba qué necesitaba atención.</p>
+          </div>
+          <div class="tarjeta">
+            <p class="eti">Sin ataduras</p>
+            <p>Sin permanencia ni penalización, con exportación de los datos en CSV antes de cancelar.</p>
+          </div>
+        </div>
+
+        <h3 style="margin-top:2.2rem">Las 8 áreas que se ofrecían</h3>
+        <ul class="areas" aria-label="Áreas automatizables">
+          <li>Finanzas</li><li>Ventas</li><li>Producto</li><li>Marketing</li>
+          <li>Operaciones</li><li>Personas</li><li>I+D</li><li>Gobierno</li>
+        </ul>
+        <p class="nota" style="margin-top:1rem">Integraciones citadas en la oferta: GitHub, Stripe, Slack, Google Workspace y n8n, entre otras.</p>
+      </div>
+    </section>
+
+    <section id="agentes" class="seccion-alt" aria-labelledby="t-agentes">
+      <div class="contenedor">
+        <p class="antetitulo">La organización</p>
+        <h2 id="t-agentes">Un equipo de agentes por departamentos</h2>
+        <p class="intro">La arquitectura replicaba la estructura de una empresa: un orquestador arriba, agentes de núcleo por departamento que se ejecutan con horario programado, y agentes de apoyo que dependen de ellos. El orquestador lee la salida de todos con un contrato común y la resume en un solo documento, en lugar de un informe por agente.</p>
+
+        <div class="organigrama" role="group" aria-label="Organigrama de agentes del registro final">
+          <div class="org-cima">
+            <div class="nodo-ceo">
+              <small>Gobierno · orquestador</small>
+              <strong>Orquestador global</strong>
+            </div>
+          </div>
+          <div class="org-tronco" aria-hidden="true"></div>
+          <div class="org-rama" aria-hidden="true"></div>
+
+          <div class="departamentos">
+            <div class="dpto">
+              <h3>Finanzas <span>3</span></h3>
+              <ul>
+                <li class="agente nucleo">Tesorería y runway</li>
+                <li class="agente">Pipeline contractual</li>
+                <li class="agente">Cumplimiento fiscal</li>
+              </ul>
+            </div>
+            <div class="dpto">
+              <h3>Ventas <span>2</span></h3>
+              <ul>
+                <li class="agente nucleo">Coordinador comercial</li>
+                <li class="agente nucleo">Pipeline y previsión</li>
+              </ul>
+            </div>
+            <div class="dpto">
+              <h3>Marketing <span>5</span></h3>
+              <ul>
+                <li class="agente nucleo">Coordinador de marketing</li>
+                <li class="agente nucleo">Inteligencia competitiva</li>
+                <li class="agente">Producción de contenido</li>
+                <li class="agente">Redes sociales</li>
+                <li class="agente">Operaciones y analítica de marketing</li>
+              </ul>
+            </div>
+            <div class="dpto">
+              <h3>Producto <span>1</span></h3>
+              <ul><li class="agente nucleo">Observabilidad</li></ul>
+            </div>
+            <div class="dpto">
+              <h3>Operaciones <span>1</span></h3>
+              <ul><li class="agente nucleo">Seguimiento de OKR</li></ul>
+            </div>
+            <div class="dpto">
+              <h3>Personas <span>1</span></h3>
+              <ul><li class="agente nucleo">Pulso organizacional</li></ul>
+            </div>
+            <div class="dpto">
+              <h3>I+D <span>1</span></h3>
+              <ul><li class="agente">Vigilancia tecnológica</li></ul>
+            </div>
+            <div class="dpto">
+              <h3>Legal <span>1</span></h3>
+              <ul><li class="agente">Análisis de riesgo legal</li></ul>
+            </div>
+          </div>
+
+          <ul class="leyenda">
+            <li><span class="muestra nucleo" aria-hidden="true"></span>Agente de núcleo</li>
+            <li><span class="muestra" aria-hidden="true"></span>Agente de apoyo</li>
+          </ul>
+        </div>
+
+        <div class="rejilla r2 recuento">
+          <div class="tarjeta">
+            <p class="eti">Cómo cambió el recuento</p>
+            <p>El diseño de abril de 2026 preveía 24 agentes (7 de núcleo y 17 secundarios) en 8 departamentos. En agosto de 2026 se consolidó el registro: quedaron 16 agentes con código, 16 pasaron a una lista de pendientes y 12 se absorbieron en otros.</p>
+          </div>
+          <div class="tarjeta">
+            <p class="eti">Autonomía por riesgo</p>
+            <p>Cuatro niveles: autónomo (solo lectura), semiautónomo (ejecuta y avisa), supervisado (propone y espera aprobación) y asistido (solo recomienda). La autonomía total se descartó para contratos, precios o publicaciones.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="control" aria-labelledby="t-control">
+      <div class="contenedor">
+        <p class="antetitulo">Agent Control Center</p>
+        <h2 id="t-control">El centro de control</h2>
+        <p class="intro">Un panel web interno para observar el sistema completo en tiempo real: qué agente se ha ejecutado, cuánto ha tardado, qué ha fallado, qué alertas ha levantado y qué decisiones esperan a una persona.</p>
+
+        <div class="rejilla r3">
+          <div class="tarjeta">
+            <h3>Cola de decisiones humanas</h3>
+            <p>Una sola bandeja para todas las decisiones que necesitan aprobación, venga del agente que venga, ordenada por urgencia e impacto (bajo, medio, alto, crítico) y con plazo. Si el plazo vence sin respuesta, la acción por defecto es no ejecutar.</p>
+          </div>
+          <div class="tarjeta">
+            <h3>Alertas por niveles</h3>
+            <ul class="niveles" aria-label="Niveles de alerta">
+              <li><span class="nivel n1">L1</span><span>Informativa</span></li>
+              <li><span class="nivel n2">L2</span><span>Aviso</span></li>
+              <li><span class="nivel n3">L3</span><span>Urgente</span></li>
+              <li><span class="nivel n4">L4</span><span>Crítica</span></li>
+            </ul>
+            <p style="margin-top:.8rem">Cada alerta podía marcarse como falso positivo para calibrar los umbrales.</p>
+          </div>
+          <div class="tarjeta">
+            <h3>Informes ejecutivos</h3>
+            <p>Briefing diario, resumen semanal e informe mensual para consejo, con KPI por departamento, riesgos, oportunidades y decisiones clave.</p>
+          </div>
+        </div>
+
+        <div class="rejilla r4" style="margin-top:1rem">
+          <div class="tarjeta"><p class="eti">Actividad</p><p>Registro cronológico de ejecuciones con duración, estado y disparador.</p></div>
+          <div class="tarjeta"><p class="eti">Errores</p><p>Agrupados por agente con severidad de SEV1 a SEV4 y estado.</p></div>
+          <div class="tarjeta"><p class="eti">Métricas</p><p>Tokens, latencia y coste por agente a lo largo del tiempo.</p></div>
+          <div class="tarjeta"><p class="eti">Salud del sistema</p><p>Agentes disponibles, frescura de los datos y latencia media.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="arquitectura" class="seccion-alt" aria-labelledby="t-arquitectura">
+      <div class="contenedor">
+        <p class="antetitulo">Cómo estaba hecho</p>
+        <h2 id="t-arquitectura">Arquitectura</h2>
+        <p class="intro">Una arquitectura jerárquica de tres capas, servida por una aplicación Python sin paso de compilación en el frontend.</p>
+
+        <div class="capas" role="list" aria-label="Capas del sistema">
+          <div class="capa" role="listitem"><b>Capa 1 · Orquestador</b><p>Consume la salida estándar de cada departamento y produce el informe consolidado.</p></div>
+          <div class="capa" role="listitem"><b>Capa 2 · Núcleo</b><p>Agentes departamentales con horario programado. Producen métricas, alertas y decisiones pendientes.</p></div>
+          <div class="capa" role="listitem"><b>Capa 3 · Apoyo</b><p>Agentes especializados que dependen del agente de núcleo de su departamento.</p></div>
+        </div>
+
+        <div class="rejilla r2">
+          <div class="tarjeta">
+            <h3>Pila técnica</h3>
+            <ul class="lista">
+              <li>Python 3.11 y FastAPI en el servidor.</li>
+              <li>Plantillas Jinja2 con HTMX y Tailwind CSS: interfaz renderizada en servidor, sin paso de compilación.</li>
+              <li>SQLAlchemy 2.0. Nació sobre SQLite por ser local y sin configuración; después pasó a PostgreSQL con aislamiento por cliente.</li>
+              <li>Planificador con trabajos persistentes para la cadencia de los agentes.</li>
+              <li>Capa de acceso a modelos de lenguaje con varios proveedores, incluido un endpoint autoalojado.</li>
+            </ul>
+          </div>
+          <div class="tarjeta">
+            <h3>Decisiones de diseño</h3>
+            <ul class="lista">
+              <li>Contrato de salida común para todos los agentes: el orquestador no necesita conocer su lógica interna.</li>
+              <li>Ejecución protegida: si un agente falla, entrega una salida degradada en lugar de romper el ciclo.</li>
+              <li>Bus de eventos entre agentes en vez de llamadas directas.</li>
+              <li>Registro de auditoría de solo anexado.</li>
+              <li>Ejecución programada y, además, reacción a eventos críticos fuera de horario.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="capturas" aria-labelledby="t-capturas">
+      <div class="contenedor">
+        <p class="antetitulo">La interfaz</p>
+        <h2 id="t-capturas">Capturas del centro de control</h2>
+        <p class="aviso-capturas">Capturas reales de la interfaz, tomadas en local en diciembre de 2026 sobre una base de datos vacía rellenada con <strong>datos ficticios de demostración</strong>. Ningún dato procede de clientes ni del sistema en producción.</p>
+
+        <div class="capturas">
+          <figure>
+            <div class="marco"><a href="assets/capturas/cola-hitl.webp"><img src="assets/capturas/cola-hitl.webp" width="1184" height="900" loading="lazy" alt="Cola de decisiones humanas con cuatro elementos pendientes: cada uno muestra impacto, agente que lo propone, plazo y botones Aprobar y Rechazar."></a></div>
+            <figcaption><strong>Cola de decisiones humanas.</strong> Cada propuesta indica impacto, agente de origen y plazo.</figcaption>
+          </figure>
+          <figure>
+            <div class="marco"><a href="assets/capturas/agentes.webp"><img src="assets/capturas/agentes.webp" width="1160" height="640" loading="lazy" alt="Rejilla con los 16 agentes del registro, cada uno con su departamento, si es de núcleo o de apoyo, su último estado (correcto, degradado o error) y la duración de la última ejecución."></a></div>
+            <figcaption><strong>Estado de los agentes.</strong> Último resultado y duración de cada uno de los 16 agentes.</figcaption>
+          </figure>
+          <figure>
+            <div class="marco"><a href="assets/capturas/alertas.webp"><img src="assets/capturas/alertas.webp" width="1184" height="900" loading="lazy" alt="Vista de alertas con contadores de alertas críticas y urgentes, filtros por nivel y tarjetas con descripción y acción recomendada."></a></div>
+            <figcaption><strong>Alertas.</strong> Filtro por nivel, acción recomendada y marca de falso positivo.</figcaption>
+          </figure>
+          <div class="rejilla r2">
+            <figure>
+              <div class="marco"><a href="assets/capturas/informes.webp"><img src="assets/capturas/informes.webp" width="1184" height="640" loading="lazy" alt="Lista de informes ejecutivos con un briefing diario y un resumen semanal generados por el agente orquestador."></a></div>
+              <figcaption><strong>Informes ejecutivos.</strong> Briefing diario y resumen semanal.</figcaption>
+            </figure>
+            <figure>
+              <div class="marco"><a href="assets/capturas/panel-general.webp"><img src="assets/capturas/panel-general.webp" width="1440" height="900" loading="lazy" alt="Panel general con el menú lateral de secciones y los contadores de agentes, alertas activas y decisiones pendientes."></a></div>
+              <figcaption><strong>Panel general.</strong> Contadores y menú de secciones. Los costes aparecen a cero porque la demo no ejecutó ningún modelo.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="estado" class="seccion-alt" aria-labelledby="t-estado">
+      <div class="contenedor">
+        <p class="antetitulo">Estado</p>
+        <h2 id="t-estado">En pausa desde noviembre de 2026</h2>
+        <div class="estado">
+          <p style="margin:0">Empresa Automatizada no está operativa.</p>
+          <ul>
+            <li>El servidor y los agentes están detenidos.</li>
+            <li>No se presta servicio ni se aceptan pagos.</li>
+            <li>Esta página documenta lo que se construyó, como escaparate y registro.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p style="margin:0">Empresa Automatizada · caso de estudio de David Moya · <a href="https://pedri77.github.io/">Portfolio</a></p>
+      <p class="sello" style="margin:0">Construido con IA</p>
+    </div>
+  </footer>
+</body>
+</html>
